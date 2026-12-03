@@ -8,6 +8,10 @@
 [![Team Member 1](https://img.shields.io/badge/DB:김지훈-8B00FF?style=social&logo=github)](https://github.com/housekjh1)
 [![Team Member 1](https://img.shields.io/badge/FE:지병규-8B00FF?style=social&logo=github)](https://github.com/Read-Ji-Code)
 
+송수 유량 예측 API 및 Flask 연동 · 사용자가 선택한 기준 시각을 기준으로 이전 데이터와 해당 시각부터의 데이터를 Spring Data JPA로 각각 최대 144건씩 조회했습니다. 데이터를 시간순으로 정렬해 Flask 서버에 전달하고 예측 응답을 반환하는 로직을 작성했습니다.
+예측 요청 이력 저장 · 로그인 세션에서 사용자 정보를 가져와 사용자명, 배수지 코드, 예측 대상 시각, 요청 시각을 MySQL에 저장하는 기능을 구현했습니다.
+OAuth2 로그인 및 회원 관리 · Spring Security로 OAuth2 로그인을 연동하고, 로그인 시 회원 정보를 등록하거나 갱신해 세션에 저장했습니다. 회원 목록 조회, 역할 변경, 회원 삭제 API를 작성했습니다.
+
 
 ## 개발 기간
 
